@@ -15,12 +15,13 @@
 		Permissions-Policy "camera=(), geolocation=(), microphone=()"
 		# Next.js puts inline scripts in the HTML, so a static site cannot drop 'unsafe-inline'.
 		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
-		Cache-Control "public, max-age=0, must-revalidate"
 	}
 
-	# Hashed names: the content of a URL never changes
-	@immutable path /_next/static/*
-	header @immutable Cache-Control "public, max-age=31536000, immutable"
+	# Hashed names never change their content. Two exclusive matchers, so neither overrides the other.
+	@hashed path /_next/static/*
+	header @hashed Cache-Control "public, max-age=31536000, immutable"
+	@unhashed not path /_next/static/*
+	header @unhashed Cache-Control "public, max-age=0, must-revalidate"
 
 	redir /en/ /en permanent
 	try_files {path} {path}.html
