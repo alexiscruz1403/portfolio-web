@@ -14,7 +14,7 @@ export const CONTACT = {
 };
 
 /**
- * Set to a file in `public/`, such as '/photo.webp', to replace the placeholder.
+ * Set to a file in `public/`, such as '/photo.webp', to show it. Without it, the hero is text only.
  * It is shown at a 4:5 ratio, so at least 800 x 1000 px.
  */
 export const PHOTO: string | undefined = undefined;

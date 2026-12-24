@@ -13,7 +13,6 @@
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
   --color-photo: var(--photo);
-  --color-photo-ink: var(--photo-ink);
 }
 
 :root {
@@ -26,7 +25,6 @@
   --accent: #2563eb;
   --on-accent: #ffffff;
   --photo: #e8ecf0;
-  --photo-ink: #b4bdc9;
 }
 
 [data-theme='dark'] {
@@ -39,7 +37,6 @@
   --accent: #8ab0ff;
   --on-accent: #0c0c0e;
   --photo: #1c1c21;
-  --photo-ink: #43434c;
 }
 
 @layer base {
