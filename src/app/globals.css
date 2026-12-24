@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-photo: var(--photo);
+}
+
+:root {
+  color-scheme: light;
+  --bg: #fafafa;
+  --card: #ffffff;
+  --ink: #09090b;
+  --muted: #475569;
+  --line: #d9d9de;
+  --accent: #2563eb;
+  --on-accent: #ffffff;
+  --photo: #e8ecf0;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0c0c0e;
+  --card: #151518;
+  --ink: #fafafa;
+  --muted: #a9b1bf;
+  --line: #2e2e34;
+  --accent: #8ab0ff;
+  --on-accent: #0c0c0e;
+  --photo: #1c1c21;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Clears the sticky header. As padding on <html> it would also move the page when the header gets focus. */
+  main :is(section, a) {
+    scroll-margin-top: 5.5rem;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  p,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    * {
+      transition: none !important;
+    }
+  }
+}
+
+@utility container-page {
+  width: min(100% - 2.5rem, 75rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 3rem, 75rem);
+  }
+}

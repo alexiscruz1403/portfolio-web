@@ -1,0 +1,17 @@
+# Portfolio website on the VPS. Needs the shared infrastructure (Docker network "portfolio").
+# That infrastructure already uses the Compose project name "portfolio".
+name: web-portfolio
+
+services:
+  web:
+    build: { context: .., target: web }
+    image: portfolio-web:latest
+    restart: unless-stopped
+    mem_limit: 64m
+    networks:
+      portfolio:
+        aliases: [portfolio-web]
+
+networks:
+  portfolio:
+    external: true
