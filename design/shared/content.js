@@ -7,9 +7,9 @@ const LINKS = {
   github: 'https://github.com/alexiscruz1403',
 };
 const PROJECT_META = {
-  ruta: { name: 'Ruta Nacional', demo: 'https://rutanacional.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/sistema-boleteria', stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Mercado Pago'], w: 1280, h: 800 },
-  tano: { name: 'Bodegón Tano', demo: 'https://bodegontano.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/sistema-gestion-gastronomico', stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Socket.IO'], w: 1280, h: 720 },
-  mesa: { name: 'Mesa de ayuda', demo: 'https://mesadeayuda.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/sistema-soporte', stack: ['Next.js', 'Express', 'PostgreSQL', 'Redis', 'Socket.IO'], w: 1280, h: 800 },
+  ruta: { name: 'Ruta Nacional', demo: 'https://rutanacional.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/ruta-nacional', stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Mercado Pago'], w: 1280, h: 800 },
+  tano: { name: 'Bodegón Tano', demo: 'https://bodegontano.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/bodegon-tano', stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Socket.IO'], w: 1280, h: 720 },
+  mesa: { name: 'Mesa de ayuda', demo: 'https://mesadeayuda.alexis-cruz.website', repo: 'https://github.com/alexiscruz1403/mesa-de-ayuda', stack: ['Next.js', 'Express', 'PostgreSQL', 'Redis', 'Socket.IO'], w: 1280, h: 800 },
 };
 const SKILLS = {
   frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
