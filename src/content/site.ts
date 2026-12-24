@@ -20,7 +20,10 @@ export const CONTACT = {
 export const PHOTO: string | undefined = undefined;
 
 /** The download button of a language only appears once its PDF is in `public/cv/` and set here. */
-export const CV: Partial<Record<Locale, string>> = {};
+export const CV: Partial<Record<Locale, string>> = {
+  es: '/cv/alexis-cruz-cv-es.pdf',
+  en: '/cv/alexis-cruz-cv-en.pdf',
+};
 
 interface Project {
   id: ProjectId;

@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { CONTENT } from '../src/content';
-import { CONTACT, PATHS, PROJECTS } from '../src/content/site';
+import { CONTACT, CV, PATHS, PROJECTS } from '../src/content/site';
 import type { Locale } from '../src/content/types';
 
 const LOCALES: Locale[] = ['es', 'en'];
@@ -54,6 +54,19 @@ for (const locale of LOCALES) {
         const alternate = await href(`link[rel=alternate][hreflang=${other}]`);
         expect(new URL(alternate!).pathname).toBe(PATHS[other]);
       }
+    });
+
+    test('downloads the CV of its language', async ({ page, request }) => {
+      const file = CV[locale];
+      test.skip(!file);
+      await page.goto(PATHS[locale]);
+      const link = page.getByRole('link', { name: copy.contact.cv });
+      await expect(link).toHaveAttribute('href', file!);
+      const [download] = await Promise.all([page.waitForEvent('download'), link.click()]);
+      expect(download.suggestedFilename()).toBe(file!.split('/').at(-1));
+      const response = await request.get(file!);
+      expect(response.headers()['content-type']).toBe('application/pdf');
+      expect((await response.body()).subarray(0, 5).toString()).toBe('%PDF-');
     });
 
     test('links to the demos, the code and every contact channel', async ({ page }) => {
