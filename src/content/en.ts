@@ -56,29 +56,29 @@ export const en: Content = {
           'Out of 20 simultaneous bookings for the same seat, one wins and 19 are told it is taken. A test checks it on every change.',
       },
       tano: {
-        headline: 'Four screens, one order',
+        headline: 'The kitchen keeps going without internet',
         summary:
           'Real-time orders, floor, cashier and kitchen for a restaurant with several branches.',
         problem:
-          'An order goes through the customer, the cashier, the kitchen and the counter. If each screen reads its status its own way, food goes cold or gets handed over twice.',
+          'The internet goes down in the middle of service. The kitchen keeps cooking and the cashier keeps charging, while others may change those same orders.',
         thinking:
-          'The hard part was not notifying fast, it was having everyone talk about the same order. A quick alert with the wrong data only spreads the mistake.',
+          'Saving the changes to send them later was the easy part. The hard part was coming back: by then, someone else may have cancelled the order or charged it.',
         decision:
-          'A single definition of the statuses and which one can follow which, shared by the server and the screens. The alert goes out only once the change is saved. I ruled out relying on checks every few seconds: someone would always be looking at old data.',
+          'Each change is sent in order, with the time it really happened. If it contradicts what already happened, or is over 30 minutes old, a person decides. I ruled out letting the last change win: with a payment, that means money recorded wrong.',
         result:
-          'One order moves through four screens without reloading any of them. If the kitchen loses its connection, it keeps working and catches up on its own.',
+          'The kitchen reloads offline, finishes an order and syncs on its own. A payment someone else already recorded is held for review. Tests cover both cases.',
       },
       mesa: {
         headline: 'No ticket expires in silence',
         summary: 'Customer support by portal, chat and email, with a shared inbox for the team.',
         problem:
-          'A ticket with no owner can miss its deadline without anyone noticing. The customer finds out before the team does.',
+          'A reply was promised within four hours. If nobody looks at that ticket, the team finds out once it is already late.',
         thinking:
-          'A four-hour deadline that starts on Friday at 5 pm does not end at 9 pm. To warn people in time, I first had to define time: business hours, holidays and pauses while waiting for the customer.',
+          'Four hours of support are not four hours on the clock. A ticket from Friday afternoon may be due on Monday, and time stops while waiting for the customer.',
         decision:
-          "Store each ticket's deadline already calculated, check it every minute and assign every new ticket automatically. I ruled out working it out when the screen opens: it would only warn whoever is already looking.",
+          'Store the due date when the ticket is created and move it only after a pause or a change of priority. Checking every minute is then just comparing dates. I ruled out working through the calendar of every ticket on every check.',
         result:
-          'The team is warned before the deadline, and an overdue urgent ticket can move to another agent on its own. Two tickets arriving together never take the same turn.',
+          'It warns at 80% of the time allowed, and only once even if the check runs again. Tests cover holidays, weekends and pauses.',
       },
     },
   },

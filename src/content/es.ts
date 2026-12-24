@@ -56,30 +56,30 @@ export const es: Content = {
           'De 20 reservas simultáneas del mismo asiento, una gana y 19 reciben un aviso. Un test lo comprueba en cada cambio.',
       },
       tano: {
-        headline: 'Cuatro pantallas, un solo pedido',
+        headline: 'La cocina no se detiene sin internet',
         summary:
           'Pedidos, salón, caja y cocina en tiempo real para un restaurante con varias sucursales.',
         problem:
-          'Un pedido pasa por el cliente, la caja, la cocina y el mostrador. Si cada pantalla entiende su estado a su manera, la comida se enfría o se entrega dos veces.',
+          'Se corta internet en pleno servicio. La cocina sigue preparando y la caja sigue cobrando, mientras otros pueden cambiar esos mismos pedidos.',
         thinking:
-          'Lo difícil no era avisar rápido, era que todos hablaran del mismo pedido. Un aviso veloz con un dato equivocado solo reparte el error.',
+          'Guardar los cambios para enviarlos después era la parte fácil. Lo difícil era la vuelta: para entonces, otra persona pudo cancelar el pedido o cobrarlo.',
         decision:
-          'Una única definición de los estados y de cuál puede seguir a cuál, compartida por el servidor y las pantallas. El aviso sale recién cuando el cambio quedó guardado. Descarté depender de consultas cada tantos segundos: siempre habría alguien mirando algo viejo.',
+          'Cada cambio se envía en orden y con su hora real. Si contradice lo que ya pasó, o tiene más de 30 minutos, decide una persona. Descarté que gane el último cambio: con un cobro, eso es plata mal registrada.',
         result:
-          'Un pedido recorre cuatro pantallas sin recargar ninguna. Si la cocina se queda sin internet, sigue trabajando y se pone al día sola.',
+          'La cocina recarga sin conexión, termina un pedido y se sincroniza sola. Un cobro que otro ya registró queda para revisar. Hay tests de los dos casos.',
       },
       mesa: {
         headline: 'Ningún ticket vence en silencio',
         summary:
           'Soporte al cliente con portal, chat y email, y una bandeja compartida para el equipo.',
         problem:
-          'Un ticket sin dueño puede vencer sin que nadie lo note. El cliente se entera antes que el equipo.',
+          'Se prometió una respuesta en cuatro horas. Si nadie mira ese ticket, el equipo se entera cuando ya venció.',
         thinking:
-          'Un plazo de cuatro horas que empieza un viernes a las 17 no vence a las 21. Para avisar a tiempo, primero había que definir el tiempo: horas hábiles, feriados y pausas mientras se espera al cliente.',
+          'Cuatro horas de atención no son cuatro horas de reloj. Un ticket del viernes a la tarde puede vencer el lunes, y el tiempo no corre mientras se espera al cliente.',
         decision:
-          'Guardar en cada ticket su vencimiento ya calculado, revisarlo cada minuto y asignar cada ticket nuevo de forma automática. Descarté calcular el plazo al abrir la pantalla: solo avisaría a quien ya está mirando.',
+          'Guardar el vencimiento al crear el ticket y moverlo solo si hay una pausa o cambia la prioridad. Así, revisar cada minuto es comparar fechas. Descarté recalcular el calendario de cada ticket en cada revisión.',
         result:
-          'El equipo recibe el aviso antes del vencimiento y un urgente vencido puede pasar solo a otro agente. Dos tickets que llegan juntos no toman el mismo turno.',
+          'Avisa al 80 % del plazo y una sola vez, aunque la revisión se repita. Hay tests con feriados, fines de semana y pausas.',
       },
     },
   },
