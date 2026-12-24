@@ -1,0 +1,9 @@
+alexis-cruz.website {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy portfolio-web:80
+}
+
+www.alexis-cruz.website {
+	redir https://alexis-cruz.website{uri} permanent
+}
