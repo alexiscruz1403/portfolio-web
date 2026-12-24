@@ -40,7 +40,7 @@ export const PROJECTS: Project[] = [
     name: 'Ruta Nacional',
     demoUrl: 'https://rutanacional.alexis-cruz.website',
     repoUrl: 'https://github.com/alexiscruz1403/ruta-nacional',
-    stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Mercado Pago'],
+    stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Socket.IO', 'Mercado Pago'],
   },
   {
     id: 'tano',

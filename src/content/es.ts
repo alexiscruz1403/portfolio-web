@@ -92,7 +92,7 @@ export const es: Content = {
       'Busco sumarme a un equipo como Desarrollador Web Full Stack Junior, en modalidad remota o presencial en Salta Capital, donde pueda seguir creciendo y aportar valor real desde el día uno.',
     ],
     learning: 'Aprendiendo actualmente',
-    learningItems: 'Docker y MongoDB',
+    learningItems: 'Docker, GitHub Actions y MongoDB',
   },
   skills: {
     title: 'Skills y tech stack',

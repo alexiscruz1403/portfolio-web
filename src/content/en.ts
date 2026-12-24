@@ -91,7 +91,7 @@ export const en: Content = {
       'I am looking to join a team as a Junior Full Stack Web Developer, remotely or on site in Salta, Argentina, where I can keep growing and add real value from day one.',
     ],
     learning: 'Currently learning',
-    learningItems: 'Docker and MongoDB',
+    learningItems: 'Docker, GitHub Actions and MongoDB',
   },
   skills: {
     title: 'Skills and tech stack',
