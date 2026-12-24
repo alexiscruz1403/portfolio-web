@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portfolio: tres propuestas</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;font:15px/1.4 system-ui,sans-serif;background:light-dark(#e9eaec,#1d1e20);color:light-dark(#111,#eee)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px 16px}
+fieldset{display:flex;gap:4px;border:0;margin:0;padding:0}
+legend{position:absolute;clip-path:inset(50%)}
+button{font:inherit;min-height:36px;padding:0 12px;border:1px solid light-dark(#b9bbc0,#4a4c50);border-radius:8px;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:light-dark(#111,#eee);color:light-dark(#fff,#111);border-color:transparent}
+a{color:inherit;margin-left:auto}
+#w{flex:1;min-height:0;display:flex;justify-content:center;overflow:auto}
+iframe{border:0;width:100%;height:100%;flex:none;background:#fff}
+</style></head><body>
+<header>
+<fieldset id="d"><legend>Propuesta</legend><button data-v="emil">Emil Kowalski</button><button data-v="uiux-pro-max">UI/UX Pro Max</button><button data-v="impeccable">Impeccable</button></fieldset>
+<fieldset id="s"><legend>Ancho</legend><button data-v="100%">Escritorio</button><button data-v="768px">Tablet</button><button data-v="375px">Celular</button></fieldset>
+<a id="o" target="_blank">Abrir en otra pestaña</a>
+</header><div id="w"><iframe id="f" title="Propuesta"></iframe></div>
+<script>
+const f=document.getElementById('f'),o=document.getElementById('o');
+const pick=(id,v,fn)=>{document.querySelectorAll('#'+id+' button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));fn(v)};
+const D=v=>{f.src=o.href=v+'.html';history.replaceState(0,'','#'+v)},S=v=>{f.style.width=v};
+d.onclick=e=>e.target.dataset.v&&pick('d',e.target.dataset.v,D);s.onclick=e=>e.target.dataset.v&&pick('s',e.target.dataset.v,S);
+pick('d',location.hash.slice(1)||'emil',D);pick('s','100%',S);
+</script></body></html>
