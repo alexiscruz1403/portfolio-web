@@ -36,18 +36,21 @@ export const PROJECTS: Project[] = [
     id: 'ruta',
     name: 'Ruta Nacional',
     demoUrl: 'https://rutanacional.alexis-cruz.website',
+    repoUrl: 'https://github.com/alexiscruz1403/sistema-boleteria',
     stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Mercado Pago'],
   },
   {
     id: 'tano',
     name: 'Bodegón Tano',
     demoUrl: 'https://bodegontano.alexis-cruz.website',
+    repoUrl: 'https://github.com/alexiscruz1403/sistema-gestion-gastronomico',
     stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Socket.IO'],
   },
   {
     id: 'mesa',
     name: 'Mesa de ayuda',
     demoUrl: 'https://mesadeayuda.alexis-cruz.website',
+    repoUrl: 'https://github.com/alexiscruz1403/sistema-soporte',
     stack: ['Next.js', 'Express', 'PostgreSQL', 'Redis', 'Socket.IO'],
   },
 ];

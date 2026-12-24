@@ -56,7 +56,7 @@ for (const locale of LOCALES) {
       }
     });
 
-    test('links to the demos and to every contact channel', async ({ page }) => {
+    test('links to the demos, the code and every contact channel', async ({ page }) => {
       await page.goto(PATHS[locale]);
       for (const project of PROJECTS) {
         const article = page.getByRole('article', {
@@ -66,6 +66,9 @@ for (const locale of LOCALES) {
           'href',
           project.demoUrl,
         );
+        const code = article.getByRole('link', { name: copy.ui.code });
+        if (project.repoUrl) await expect(code).toHaveAttribute('href', project.repoUrl);
+        else await expect(code).toHaveCount(0);
       }
       const contact = page.locator('#contact');
       for (const url of [
