@@ -4,7 +4,7 @@ export const es: Content = {
   meta: {
     title: 'Alexis Cruz | Full Stack Web Developer',
     description:
-      'Portfolio de Alexis Cruz, desarrollador web full stack junior de Salta, Argentina. Tres sistemas en línea, con el problema que resuelve cada uno y las decisiones detrás.',
+      'Portfolio de Alexis Cruz, desarrollador web full stack junior de Salta, Argentina. Tres proyectos personales en línea, con el problema que resuelve cada uno y las decisiones detrás.',
   },
   nav: {
     projects: 'Proyectos',
@@ -35,7 +35,8 @@ export const es: Content = {
   },
   projects: {
     title: 'Proyectos',
-    intro: 'Tres sistemas en línea. De cada uno, el problema que más importaba y qué decidí.',
+    intro:
+      'Tres proyectos personales en línea, hechos para empresas ficticias. De cada uno, el problema que más importaba y qué decidí.',
     labels: {
       problem: 'El problema',
       thinking: 'Cómo lo pensé',
@@ -45,7 +46,7 @@ export const es: Content = {
     items: {
       ruta: {
         headline: 'Un asiento nunca se vende dos veces',
-        summary: 'Venta de pasajes y operación para una empresa de micros de larga distancia.',
+        summary: 'Venta de pasajes y operación para empresas de micros de larga distancia.',
         problem:
           'Dos personas quieren el mismo asiento en el mismo instante. Y ese asiento, vendido hasta Rosario, tiene que poder venderse de nuevo desde Rosario.',
         thinking:
@@ -58,7 +59,7 @@ export const es: Content = {
       tano: {
         headline: 'La cocina no se detiene sin internet',
         summary:
-          'Pedidos, salón, caja y cocina en tiempo real para un restaurante con varias sucursales.',
+          'Pedidos, salón, caja y cocina en tiempo real para restaurantes con varias sucursales.',
         problem:
           'Se corta internet en pleno servicio. La cocina sigue preparando y la caja sigue cobrando, mientras otros pueden cambiar esos mismos pedidos.',
         thinking:
@@ -99,7 +100,7 @@ export const es: Content = {
       frontend: 'Frontend',
       backend: 'Backend',
       database: 'Base de datos',
-      tools: 'Herramientas',
+      tools: 'Testing y tools',
     },
   },
   experience: {
@@ -128,12 +129,12 @@ export const es: Content = {
     ],
     certificationItems: [
       {
-        title: 'Advanced Full Stack Developer Certification',
+        title: 'Certificación Avanzada en Full Stack Developer',
         place: 'ITBA',
         when: '2025',
       },
       {
-        title: 'English B2 Level',
+        title: 'Inglés, nivel B2',
         place: 'Anglia Examinations',
         when: '2021',
       },

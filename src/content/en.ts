@@ -4,7 +4,7 @@ export const en: Content = {
   meta: {
     title: 'Alexis Cruz | Full Stack Web Developer',
     description:
-      'Portfolio of Alexis Cruz, junior full stack web developer from Salta, Argentina. Three live systems, with the problem each one solves and the decisions behind it.',
+      'Portfolio of Alexis Cruz, junior full stack web developer from Salta, Argentina. Three live personal projects, with the problem each one solves and the decisions behind it.',
   },
   nav: {
     projects: 'Projects',
@@ -35,7 +35,8 @@ export const en: Content = {
   },
   projects: {
     title: 'Projects',
-    intro: 'Three live systems. For each one, the problem that mattered most and what I decided.',
+    intro:
+      'Three live personal projects, built for fictional companies. For each one, the problem that mattered most and what I decided.',
     labels: {
       problem: 'The problem',
       thinking: 'How I thought about it',
@@ -45,7 +46,7 @@ export const en: Content = {
     items: {
       ruta: {
         headline: 'A seat is never sold twice',
-        summary: 'Ticket sales and operations for a long-distance bus company.',
+        summary: 'Ticket sales and operations for long-distance bus companies.',
         problem:
           'Two people want the same seat at the same instant. And that seat, sold as far as Rosario, must be available again from Rosario onwards.',
         thinking:
@@ -58,7 +59,7 @@ export const en: Content = {
       tano: {
         headline: 'The kitchen keeps going without internet',
         summary:
-          'Real-time orders, floor, cashier and kitchen for a restaurant with several branches.',
+          'Real-time orders, floor, cashier and kitchen for restaurants with several branches.',
         problem:
           'The internet goes down in the middle of service. The kitchen keeps cooking and the cashier keeps charging, while others may change those same orders.',
         thinking:
@@ -98,7 +99,7 @@ export const en: Content = {
       frontend: 'Frontend',
       backend: 'Backend',
       database: 'Databases',
-      tools: 'Tools',
+      tools: 'Testing and tools',
     },
   },
   experience: {

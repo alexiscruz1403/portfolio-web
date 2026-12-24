@@ -59,8 +59,17 @@ export const PROJECTS: Project[] = [
 ];
 
 export const SKILLS: Record<SkillGroupId, TechName[]> = {
-  frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
-  backend: ['Node.js', 'Express', 'NestJS', 'PHP', 'Laravel'],
-  database: ['PostgreSQL', 'MySQL'],
-  tools: ['Git', 'GitHub', 'VS Code', 'Claude Code', 'Postman'],
+  frontend: [
+    'React',
+    'Next.js',
+    'Angular',
+    'TypeScript',
+    'JavaScript',
+    'HTML',
+    'CSS',
+    'Tailwind CSS',
+  ],
+  backend: ['Node.js', 'Express', 'NestJS', 'Socket.IO', 'PHP', 'Laravel'],
+  database: ['PostgreSQL', 'MySQL', 'Redis'],
+  tools: ['Vitest', 'Playwright', 'Git', 'GitHub', 'VS Code', 'Claude Code', 'Postman'],
 };

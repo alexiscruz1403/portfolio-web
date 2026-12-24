@@ -36,7 +36,7 @@ One central problem per project, told in four steps: the problem, how I thought 
 
 Each technology uses its brand logo, always next to its name, in `public/logos/`:
 
-- [Devicon](https://github.com/devicons/devicon) 2.18.0 (MIT): React, TypeScript, JavaScript, HTML, Node.js, NestJS, PHP, Laravel, PostgreSQL, MySQL, Redis, Socket.IO, Git, VS Code and Postman.
+- [Devicon](https://github.com/devicons/devicon) 2.18.0 (MIT): React, Angular, TypeScript, JavaScript, HTML, Tailwind CSS, Node.js, NestJS, PHP, Laravel, PostgreSQL, MySQL, Redis, Socket.IO, Vitest, Playwright, Git, VS Code and Postman.
 - [Simple Icons](https://github.com/simple-icons/simple-icons) 16.41.0 (CC0), in the brand color: Next.js, Express, CSS, GitHub, Claude Code and Mercado Pago.
 
 Next.js, Express, GitHub, Socket.IO and MySQL are too dark for the dark theme, so there they use a white version. The logos are trademarks of their owners.

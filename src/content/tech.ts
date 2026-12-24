@@ -1,10 +1,12 @@
 export type TechName =
   | 'React'
   | 'Next.js'
+  | 'Angular'
   | 'TypeScript'
   | 'JavaScript'
   | 'HTML'
   | 'CSS'
+  | 'Tailwind CSS'
   | 'Node.js'
   | 'Express'
   | 'NestJS'
@@ -15,6 +17,8 @@ export type TechName =
   | 'Redis'
   | 'Socket.IO'
   | 'Mercado Pago'
+  | 'Vitest'
+  | 'Playwright'
   | 'Git'
   | 'GitHub'
   | 'VS Code'
@@ -31,10 +35,12 @@ interface Tech {
 export const TECH: Record<TechName, Tech> = {
   React: { logo: 'react' },
   'Next.js': { logo: 'nextjs', mono: true },
+  Angular: { logo: 'angular' },
   TypeScript: { logo: 'typescript' },
   JavaScript: { logo: 'javascript' },
   HTML: { logo: 'html5' },
   CSS: { logo: 'css' },
+  'Tailwind CSS': { logo: 'tailwindcss' },
   'Node.js': { logo: 'nodejs' },
   Express: { logo: 'express', mono: true },
   NestJS: { logo: 'nestjs' },
@@ -45,6 +51,8 @@ export const TECH: Record<TechName, Tech> = {
   Redis: { logo: 'redis' },
   'Socket.IO': { logo: 'socketio', mono: true },
   'Mercado Pago': { logo: 'mercadopago' },
+  Vitest: { logo: 'vitest' },
+  Playwright: { logo: 'playwright' },
   Git: { logo: 'git' },
   GitHub: { logo: 'github', mono: true },
   'VS Code': { logo: 'vscode' },

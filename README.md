@@ -1,6 +1,6 @@
 # Alexis Cruz: portfolio
 
-Personal website in Spanish and English: [alexis-cruz.website](https://alexis-cruz.website). It presents three live systems through the problem each one solves and the decisions behind it.
+Personal website in Spanish and English: [alexis-cruz.website](https://alexis-cruz.website). It presents three live personal projects, built for fictional companies, through the problem each one solves and the decisions behind it.
 
 ## Decisions
 
